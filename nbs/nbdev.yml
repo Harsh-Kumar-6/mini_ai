@@ -1,0 +1,9 @@
+project:
+  output-dir: _docs
+
+website:
+  title: "mini_ai"
+  site-url: "https://Harsh Kumar.github.io/miniai"
+  description: "My mini AI library built with nbdev"
+  repo-branch: main
+  repo-url: "https://github.com/Harsh Kumar/miniai"
